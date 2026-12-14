@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://unirouter.xyz",
+    "ANTHROPIC_AUTH_TOKEN": "sk-REPLACE_WITH_YOUR_UNIROUTER_KEY"
+  }
+}

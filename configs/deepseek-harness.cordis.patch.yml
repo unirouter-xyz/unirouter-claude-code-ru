@@ -1,0 +1,30 @@
+# ~/.dsh/profiles/desktop/cordis.patch.yml
+- id: llm-pi-ai
+  name: "@deepseek-ai/dsh-llm-pi-ai"
+  config:
+    providers:
+      unirouter:
+        displayName: UniRouter
+        apiKeyEnv: UNIROUTER_API_KEY
+        api: anthropic-messages
+        baseURL: https://unirouter.xyz
+        reasoning: high
+        compat:
+          forceAdaptiveThinking: true
+        models:
+          - id: claude-opus-5-5
+            name: Claude Opus 5.5
+            reasoningEfforts:
+              off:
+              low: low
+              medium: medium
+              high: high
+              max: max
+          - id: claude-sonnet-5-5
+            name: Claude Sonnet 5.5
+            reasoningEfforts:
+              off:
+              low: low
+              medium: medium
+              high: high
+              max: max

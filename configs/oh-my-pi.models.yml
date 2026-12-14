@@ -1,0 +1,11 @@
+# ~/.omp/agent/models.yml
+providers:
+  unirouter:
+    baseUrl: https://unirouter.xyz
+    api: anthropic-messages
+    apiKey: sk-REPLACE_WITH_YOUR_UNIROUTER_KEY
+    models:
+      - id: claude-opus-5-5
+        name: Claude Opus 5.5
+      - id: claude-sonnet-5-5
+        name: Claude Sonnet 5.5

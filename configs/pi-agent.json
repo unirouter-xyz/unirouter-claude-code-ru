@@ -1,0 +1,31 @@
+{
+  "providers": {
+    "unirouter": {
+      "name": "UniRouter",
+      "baseUrl": "https://unirouter.xyz",
+      "api": "anthropic-messages",
+      "apiKey": "sk-REPLACE_WITH_YOUR_UNIROUTER_KEY",
+      "compat": {
+        "sendSessionAffinityHeaders": true
+      },
+      "models": [
+        {
+          "id": "claude-opus-5-5",
+          "name": "Claude Opus 5.5",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        },
+        {
+          "id": "claude-sonnet-5-5",
+          "name": "Claude Sonnet 5.5",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "maxTokens": 128000
+        }
+      ]
+    }
+  }
+}
