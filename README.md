@@ -14,7 +14,7 @@
 
 Обычные мультимодельные агрегаторы часто перегоняют запросы через OpenAI-совместимый `/chat/completions`, из-за чего ломаются `cache_control`, стриминг инструментов и отладка длинных сессий. UniRouter пропускает **нативный формат Anthropic `/v1/messages`** для узкого списка поддерживаемых CLI-агентов:
 
-- **Стартовый бонус `$5`** после регистрации (поддерживаются российские почтовые домены: `yandex.ru`, `ya.ru`, `mail.ru`, `bk.ru`, `list.ru`, `inbox.ru`, `rambler.ru`, без паспорта и SMS-KYC).
+- **Стартовый бонус `$5`** после регистрации (при открытой дневной квоте; поддерживаются российские почтовые домены: `yandex.ru`, `yandex.com`, `ya.ru`, `mail.ru`, без паспорта и SMS-KYC).
 - **Единый публичный тариф `0.25x` (скидка 75% от прайса Anthropic)** — проверяйте актуальные цифры в реальном времени через публичный эндпоинт [`/api/pricing`](https://unirouter.xyz/api/pricing):
 
 | Модель | Ввод / 1M | Вывод / 1M | Запись кэша (5m) / 1M | Чтение кэша / 1M | 1 час в Claude Code (~25 шагов) |
@@ -96,7 +96,7 @@ npm install -g @anthropic-ai/claude-code@latest
 **UniRouter (`https://unirouter.xyz`)** is a native Anthropic `/v1/messages` gateway built specifically for **Claude Code CLI**, **OpenCode**, **Pi Agent**, **DeepSeek Harness**, **Oh My Pi**, and the **UniBot** desktop app (unrelated to `unirouter.io`).
 
 - **Public Rate (`0.25x` / 75% off list):** `claude-opus-5-5` at `$1.00 / $5.00` (5m cache write `$1.25`, cache read `$0.05` per MTok) and `claude-sonnet-5-5` at `$0.50 / $2.50` (`$0.625` / `$0.025` per MTok). Live feed: `https://unirouter.xyz/api/pricing`.
-- **Billing:** `$5` signup trial credit + pay-as-you-go native **USDC** top-ups on **Base / Arbitrum / Solana** starting at `$10` (no passport/SMS KYC).
+- **Billing:** `$5` signup trial credit (subject to daily quota; see sign-up page) + pay-as-you-go native **USDC** top-ups on **Base / Arbitrum / Solana** starting at `$10` (no passport/SMS KYC).
 - **Important URL rule:** Set `ANTHROPIC_BASE_URL="https://unirouter.xyz"` (no `/v1`) for Claude Code, Pi Agent, DSH, and Oh My Pi; set `https://unirouter.xyz/v1` for OpenCode (`@ai-sdk/anthropic`). Unsupported clients (`Cursor`, `Cline`, `curl`, generic scripts) return unbilled HTTP `403`.
 
 ## Полезные ссылки
@@ -105,4 +105,6 @@ npm install -g @anthropic-ai/claude-code@latest
 - [Тарифы Claude API](https://unirouter.xyz/ru/claude-api-tseny/) | [JSON-прайс `/api/pricing`](https://unirouter.xyz/api/pricing)
 - [Инструкции OpenCode и CLI](https://unirouter.xyz/ru/opencode-i-cli/) | [Пополнение USDC](https://unirouter.xyz/ru/oplata-usdc/)
 - [Сравнение с агрегаторами (ProxyAPI, RouterAI и др.)](https://unirouter.xyz/ru/alternativa-proxyapi-routerai/)
+- [Opus 5.5 vs Sonnet 5.5](https://unirouter.xyz/ru/opus-5-5-vs-sonnet-5-5/) | [Prompt Caching в Claude Code](https://unirouter.xyz/ru/prompt-caching-claude-code/)
+- [Как купить USDC (Bybit / Telegram Wallet)](https://unirouter.xyz/ru/kak-kupit-usdc-bybit-telegram/) | [Разбор ошибок 403 / 429](https://unirouter.xyz/ru/oshibki-claude-code-403/)
 - Поддержка и B2B-подключение: `support@unirouter.xyz`
