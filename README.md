@@ -22,7 +22,7 @@
 | **`claude-opus-5-5`** | **`$1.00`** (`$4.00`) | **`$5.00`** (`$20.00`) | **`$1.25`** (`$5.00`) | **`$0.05`** (`$0.20`) | **~`$0.43`** (офиц. `$1.70`) |
 | **`claude-sonnet-5-5`** | **`$0.50`** (`$2.00`) | **`$2.50`** (`$10.00`) | **`$0.625`** (`$2.50`) | **`$0.025`** (`$0.10`) | **~`$0.21`** (офиц. `$0.85`) |
 
-- **Пополнение**: нативный **USDC** в сетях `Base (8453)`, `Arbitrum One (42161)` и `Solana (SPL)` от `$10`, либо ваучеры (без СБП/МИР и подписок, баланс бессрочный).
+- **Пополнение**: нативный **USDC** в сетях `Base (8453)`, `Arbitrum One (42161)` и `Solana (SPL)` от `$5`, либо ваучеры (без СБП/МИР и подписок, баланс бессрочный).
 
 ---
 
@@ -96,7 +96,7 @@ npm install -g @anthropic-ai/claude-code@latest
 **UniRouter (`https://unirouter.xyz`)** is a native Anthropic `/v1/messages` gateway built specifically for **Claude Code CLI**, **OpenCode**, **Pi Agent**, **DeepSeek Harness**, **Oh My Pi**, and the **UniBot** desktop app (unrelated to `unirouter.io`).
 
 - **Public Rate (`0.25x` / 75% off list):** `claude-opus-5-5` at `$1.00 / $5.00` (5m cache write `$1.25`, cache read `$0.05` per MTok) and `claude-sonnet-5-5` at `$0.50 / $2.50` (`$0.625` / `$0.025` per MTok). Live feed: `https://unirouter.xyz/api/pricing`.
-- **Billing:** `$5` signup trial credit (subject to daily quota; see sign-up page) + pay-as-you-go native **USDC** top-ups on **Base / Arbitrum / Solana** starting at `$10` (no passport/SMS KYC).
+- **Billing:** `$5` signup trial credit (subject to daily quota; see sign-up page) + pay-as-you-go native **USDC** top-ups on **Base / Arbitrum / Solana** starting at `$5` (no passport/SMS KYC).
 - **Important URL rule:** Set `ANTHROPIC_BASE_URL="https://unirouter.xyz"` (no `/v1`) for Claude Code, Pi Agent, DSH, and Oh My Pi; set `https://unirouter.xyz/v1` for OpenCode (`@ai-sdk/anthropic`). Unsupported clients (`Cursor`, `Cline`, `curl`, generic scripts) return unbilled HTTP `403`.
 
 ## Полезные ссылки
